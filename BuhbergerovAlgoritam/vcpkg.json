@@ -1,0 +1,8 @@
+{
+  "name": "graph-coloring",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "boost-graph"
+  ],
+  "builtin-baseline": "b0ef446e4e2c635028554d83979316ed42fc2709"
+}
