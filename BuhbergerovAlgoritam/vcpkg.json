@@ -1,8 +1,13 @@
 {
-  "name": "graph-coloring",
-  "version-string": "1.0.0",
+  "name": "graph-project",
+  "version": "1.0.0",
   "dependencies": [
-    "boost-graph"
+    {
+      "name": "igraph",
+      "features": [
+        "graphml"
+      ]
+    }
   ],
-  "builtin-baseline": "b0ef446e4e2c635028554d83979316ed42fc2709"
+  "builtin-baseline": "45f3ba105f897e31bb66beeb952dc9fb03167a80"
 }

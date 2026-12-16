@@ -426,3 +426,4 @@ FodyWeavers.xsd
 #*.lscache
 
 vcpkg_installed/
+*.graphml
